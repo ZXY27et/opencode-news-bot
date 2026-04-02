@@ -124,6 +124,14 @@ async function handleCommand(command, args, userId, chatId) {
 }
 
 const server = http.createServer(async (req, res) => {
+  console.log(`${req.method} ${req.url}`);
+
+  if (req.method === 'GET') {
+    res.writeHead(200);
+    res.end('Bot is running');
+    return;
+  }
+
   if (req.method !== 'POST') {
     res.writeHead(404);
     res.end('Not Found');
@@ -138,10 +146,14 @@ const server = http.createServer(async (req, res) => {
 
   req.on('end', async () => {
     try {
+      console.log('Received body:', body.substring(0, 200));
+
       const data = JSON.parse(body);
+      console.log('Parsed data type:', data.type);
 
       // 处理 challenge 验证
       if (data.type === 'url_verification') {
+        console.log('Responding to challenge:', data.challenge);
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify({ challenge: data.challenge }));
         console.log('✅ Challenge verification passed');
