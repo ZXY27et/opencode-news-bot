@@ -1,0 +1,38 @@
+{
+  "competitors": {
+    "domestic": [
+      { "name": "TCL电视", "keywords": ["TCL", "TCL电视", "TCL TV"] },
+      { "name": "创维电视", "keywords": ["创维", "创维电视", "SKYWORTH"] },
+      { "name": "海信电视", "keywords": ["海信", "海信电视", "HISENSE"] },
+      { "name": "华为电视", "keywords": ["华为", "华为电视", "HUAWEI TV"] },
+      { "name": "海尔电视", "keywords": ["海尔", "海尔电视", "HAIER"] }
+    ],
+    "international": [
+      { "name": "YouTube Kids", "keywords": ["YouTube Kids", "Youtube for Kids"] },
+      { "name": "Kidoodle", "keywords": ["Kidoodle"] },
+      { "name": "VIDAA Kids", "keywords": ["VIDAA Kids", "VIDAA"] }
+    ]
+  },
+  "dimensions": {
+    "business": {
+      "name": "商业化",
+      "keywords": ["会员", "订阅", "商城", "衍生品", "付费", "充值", "商业"]
+    },
+    "product": {
+      "name": "产品功能",
+      "keywords": ["AI伴学", "多孩", "分龄推荐", "游戏化", "功能", "特性"]
+    },
+    "market": {
+      "name": "市场动态",
+      "keywords": ["融资", "新品", "市场份额", "发布", "上市"]
+    },
+    "content": {
+      "name": "内容生态",
+      "keywords": ["教育内容", "IP合作", "内容库", "合作"]
+    },
+    "safety": {
+      "name": "家长控制",
+      "keywords": ["防沉迷", "隐私保护", "内容管制", "家长控制"]
+    }
+  }
+}
